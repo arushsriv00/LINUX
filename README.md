@@ -1,7 +1,7 @@
 # Open Source Audit Project – Python
 
 ## Student Details
-Name: Arush Srivastava 
+Name: Arush Srivastava <br>
 Reg. Number: 24BAI10313
 
 ## Project Overview
